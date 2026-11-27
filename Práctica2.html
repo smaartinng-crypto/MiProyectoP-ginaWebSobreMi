@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de Sergio Martín García</title>
+    <link rel="stylesheet" type="text/css" href="Práctica2.css">
+</head>
+
+<body>
+    <header id="cabecera">
+        <figure id="logo" class="imagen">
+            <img src="Imagenes/OIP-1279493100.jpg" alt="Logo personal">
+            <figcaption>Logo personal</figcaption>
+        </figure>
+
+        <div id="nombreytitulo">
+            <h1>Sergio Martín García</h1>
+            <p class="subtitulo">Desarrollo de Aplicaciones Web</p>
+            <p class="frase">Frase que me identifica: Me gusta ver fútbol, ir al gimnasio y comer.</p>
+        </div>
+
+        <nav id="menu">
+            <ul class="nav">
+                <li><a href="#quiensoy">¿Quién soy?</a></li>
+                <li><a href="#proyectosyaficiones">Proyectos y Aficiones</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="mainyfooter">
+        <div id="mainyaside">
+            <main>
+                <section id="quiensoy" class="seccion">
+                    <article id="descripcion">
+                        <h2>¿Quién soy?</h2>
+                        <h3>Sobre mí</h3>
+                        <p>Tengo 21 años y vivo en Fuenlabrada (Madrid). Estudio el grado de Desarrollo de Aplicaciones
+                            Web
+                            y
+                            tengo un hermano. Soy del Real Madrid.</p>
+                    </article>
+
+                    <figure id="imagenpersonal" class="imagen">
+                        <img src="Imagenes/og-image-3030763292.png" alt="Escudo de mi equipo">
+                        <figcaption>Escudo de mi equipo</figcaption>
+                    </figure>
+                </section>
+
+                <section id="proyectosyaficiones" class="seccion">
+                    <h2 class="titulo-bloque">Proyectos, Lugares Favoritos y Aficiones</h2>
+
+                    <div class="informacion">
+                        <article id="proyectos" class="info">
+                            <h3>Mis proyectos</h3>
+                            <p>Actualmente mi principal proyecto es este grado de Desarrollo de Aplicaciones Web. Busco
+                                aprender
+                                y poder tener un trabajo con buenas condiciones en un futuro. También estoy trabajando
+                                en un
+                                proyecto de IA.</p>
+                            <a href="https://openai.com/es-ES/index/dall-e-2/">Enlace del proyecto</a>
+                        </article>
+
+                        <article id="lugaresfavoritos" class="info">
+                            <h3>Lugares favoritos</h3>
+                            <p>Me gusta caminar por la montaña los fines de semana, entre diario me gusta ir al gimnasio
+                                y
+                                en
+                                verano prefiero ir a la piscina o de vacaciones a la playa.</p>
+                        </article>
+
+                        <article id="aficiones" class="info">
+                            <h3>Mis aficiones</h3>
+                            <p>El fútbol, el gimnasio y los videojuegos.</p>
+                        </article>
+
+                        <article id="objetivos" class="info">
+                            <h3>Objetivo profesional</h3>
+                            <p>Seguir avanzando en desarrollo web o multiplataforma y sobre todo bases de datos.</p>
+                        </article>
+                    </div>
+                </section>
+
+                <div class="tablayform">
+                    <section id="habilidades">
+                        <h2>Habilidades</h2>
+                        <ul class="listahabilidades">
+                            <li>Analítico</li>
+                            <li>Resolutivo</li>
+                            <li>Proactivo</li>
+                            <li>Colaborativo</li>
+                            <li>Versátil</li>
+                            <li>Metódico</li>
+                            <li>Constante</li>
+                        </ul>
+                    </section>
+
+                    <section id="contacto" class="seccion">
+                        <h2>Contacto</h2>
+                        <form action="" method="get">
+                            <fieldset>
+                                <legend>Mensajes</legend>
+
+                                <p>
+                                    <label for="nombre">Nombre:</label><br>
+                                    <input type="text" name="nombre">
+                                </p>
+
+                                <p>
+                                    <label for="email">Correo electrónico:</label><br>
+                                    <input type="email" name="email">
+                                </p>
+
+                                <p>
+                                    <label for="motivo">Escribe el motivo del mensaje:</label><br>
+                                    <input type="text" name="motivo" list="datalist">
+                                    <datalist id="datalist">
+                                        <option value="Consulta">Consulta</option>
+                                        <option value="Colaboración">Colaboración</option>
+                                        <option value="Opinión sobre la página web">Opinión sobre la página web</option>
+                                    </datalist>
+                                </p>
+
+                                <p>
+                                    <label for="archivo">Adjunta un archivo para enviarlo:</label><br>
+                                    <input type="file" name="archivo" id="archivo">
+                                </p>
+
+                                <p>
+                                    <label for="mensaje">Mensaje:</label><br>
+                                    <textarea id="mensaje" name="mensaje" rows="6"></textarea>
+                                </p>
+
+                                <p>
+                                    <button type="submit" value="enviar"><strong>Enviar mensaje</strong></button>
+                                </p>
+                            </fieldset>
+                        </form>
+                    </section>
+                </div>
+            </main>
+
+            <aside>
+                <table>
+                    <caption>Tabla sobre mis gustos y aficiones</caption>
+                    <tr>
+                        <th>Categoría</th>
+                        <th>Actividad principal</th>
+                        <th>Momento habitual</th>
+                    </tr>
+                    <tr>
+                        <td>Deporte</td>
+                        <td>Gimnasio y fútbol</td>
+                        <td>Entre diario y fines de semana</td>
+                    </tr>
+                    <tr>
+                        <td>Ocio</td>
+                        <td>Videojuegos</td>
+                        <td>Tiempo libre</td>
+                    </tr>
+                    <tr>
+                        <td>Naturaleza</td>
+                        <td>Montaña, piscina y playa</td>
+                        <td>Fines de semana y verano</td>
+                    </tr>
+
+                </table>
+            </aside>
+        </div>
+
+        <footer id="redessociales">
+            <h2>redes sociales</h2>
+            <p>
+                <a href="" target="_blank">Instagram</a>
+                <a href="" target="_blank">LinkedIn</a>
+                <a href="" target="_blank">Twitter</a>
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>
